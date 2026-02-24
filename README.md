@@ -32,19 +32,7 @@ dataset/
 
 Each folder name will be treated as a class label.
 
----
 
-## ⚙️ Installation
-
-Clone the repository:
-
-git clone https://github.com/your-username/projectanimalfoot.git
-
-Install dependencies:
-
-pip install -r requirements.txt
-
----
 
 ## 🚀 Training the Model
 
@@ -76,5 +64,4 @@ The model will return the predicted animal label.
 
 ---
 
-## 👨‍💻 Author
-Kalemula Naveen Kumar
+
